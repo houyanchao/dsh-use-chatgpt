@@ -146,10 +146,12 @@ body[data-ds-dark-theme] .dsh-use-chatgpt-update-badge {
 .cg-plugin-row p { margin: 2px 0 0; color: var(--cg-muted); font-size: 13px; overflow-wrap: anywhere; }
 .cg-plugin-actions { display: flex; gap: 6px; flex-wrap: wrap; }
 .cg-plugin-action { justify-content: center; font-family: inherit; cursor: pointer; }
-a.cg-plugin-action {
+a.cg-plugin-action,
+button.cg-plugin-action[data-state='installPlugin']:enabled {
   background: var(--dsw-static-neutral-bluish-1000, #0f1115); color: #fff; border-color: rgb(255 255 255 / 18%);
 }
-a.cg-plugin-action:hover { background: var(--dsw-static-neutral-bluish-850, #2c2c2e); }
+a.cg-plugin-action:hover,
+button.cg-plugin-action[data-state='installPlugin']:enabled:hover { background: var(--dsw-static-neutral-bluish-850, #2c2c2e); }
 .cg-plugin-action[data-state='installedPlugin'] { color: var(--cg-muted); background: var(--cg-wash); border-color: transparent; opacity: 1; }
 .cg-plugin-row .dsh-use-chatgpt-error { grid-column: 1 / -1; }
 .cg-plugin-row .dsh-use-chatgpt-error a { color: inherit; text-decoration: underline; }
