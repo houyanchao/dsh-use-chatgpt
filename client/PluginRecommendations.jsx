@@ -1,8 +1,8 @@
 import { useId, useSyncExternalStore } from 'react';
 
 const plugins = [
-  { title: 'dsh-tab-plugin', packageName: 'dsh-tab-plugin', description: 'tabBarDescription',
-    guide: 'https://github.com/houyanchao/dsh-tab-plugin#-安装' },
+  { title: 'dsh-tab-bar', packageName: 'dsh-tab-bar', description: 'tabBarDescription',
+    guide: 'https://github.com/houyanchao/dsh-tab-bar#-安装' },
   { title: 'dsh-open-model', packageName: 'dsh-open-model', description: 'freeModelsDescription',
     guide: 'https://github.com/houyanchao/dsh-open-model#在自研-dsh-客户端安装' },
   { title: 'dsh-timeline', packageName: 'dsh-timeline', description: 'timelineDescription',
